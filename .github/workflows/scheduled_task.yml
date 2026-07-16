@@ -2,8 +2,8 @@ name: Run Scheduled Python Script
 
 on:
   schedule:
-    # Runs daily at 12:00 PM UTC (which is 5:00 PM PKT in Pakistan)
-    - cron: '0 12 * * *'
+    # Runs daily at 7:00 PM UTC (which is exactly 12:00 AM PKT in Pakistan)
+    - cron: '0 19 * * *'
   workflow_dispatch: # This adds a manual "Play" button for testing
 
 jobs:
